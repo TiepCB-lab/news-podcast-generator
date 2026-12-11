@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv*/
+.tts-validation/
+venv/
+__pycache__/
+*.py[cod]
+output/
+data/*.db*
+client_secrets*.json
+token.json
